@@ -24,4 +24,5 @@ RUN printf 'server {\n\
 
 EXPOSE 4000
 
+
 CMD ["nginx", "-g", "daemon off;"]
