@@ -1,0 +1,96 @@
+name: Deploy Sandeep Traders
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  id-token: write   # needed for OIDC login to AWS
+  contents: read
+
+concurrency:
+  group: production
+  cancel-in-progress: false
+
+env:
+  AWS_ACCOUNT_ID: ${{ secrets.AWS_ACCOUNT_ID }}
+  AWS_REGION: ${{ secrets.AWS_REGION }}
+  ECR_REPOSITORY: ${{ secrets.ECR_REPOSITORY }}
+  EC2_INSTANCE_ID: ${{ secrets.EC2_INSTANCE_ID }}
+  CONTAINER_NAME: ${{ secrets.CONTAINER_NAME }}
+  HOST_PORT: ${{ secrets.HOST_PORT }}
+  CONTAINER_PORT: ${{ secrets.CONTAINER_PORT }}
+
+jobs:
+  build-push-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Configure AWS credentials (OIDC)
+        uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          aws-region: ${{ secrets.AWS_REGION }}
+
+      - name: Log in to Amazon ECR
+        uses: aws-actions/amazon-ecr-login@v2
+
+      - name: Set image names
+        run: |
+          REGISTRY="$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com"
+          echo "REGISTRY=$REGISTRY" >> "$GITHUB_ENV"
+          echo "IMAGE=$REGISTRY/$ECR_REPOSITORY:${GITHUB_SHA}" >> "$GITHUB_ENV"
+          echo "IMAGE_LATEST=$REGISTRY/$ECR_REPOSITORY:latest" >> "$GITHUB_ENV"
+
+      - name: Build and tag Docker image
+        run: docker build -t "$IMAGE" -t "$IMAGE_LATEST" .
+
+      - name: Test the image
+        run: |
+          docker run -d --name test-app -p 8080:"$CONTAINER_PORT" "$IMAGE"
+          curl -fsS --retry 10 --retry-delay 2 --retry-all-errors http://localhost:8080 > /dev/null
+          docker rm -f test-app
+
+      - name: Push image to ECR
+        run: |
+          docker push "$IMAGE"
+          docker push "$IMAGE_LATEST"
+
+      - name: Pull and run on EC2
+        run: |
+          PARAMS=$(jq -n \
+            --arg region "$AWS_REGION" \
+            --arg registry "$REGISTRY" \
+            --arg image "$IMAGE" \
+            --arg name "$CONTAINER_NAME" \
+            --arg host "$HOST_PORT" \
+            --arg port "$CONTAINER_PORT" \
+            '{commands: [
+              "set -e",
+              "aws ecr get-login-password --region \($region) | docker login --username AWS --password-stdin \($registry)",
+              "docker pull \($image)",
+              "docker rm -f \($name) || true",
+              "docker run -d --name \($name) --restart unless-stopped -p \($host):\($port) \($image)",
+              "curl -fsS --retry 10 --retry-delay 2 --retry-all-errors http://localhost:\($host) > /dev/null",
+              "docker ps --filter name=\($name)"
+            ]}')
+
+          COMMAND_ID=$(aws ssm send-command \
+            --instance-ids "$EC2_INSTANCE_ID" \
+            --document-name AWS-RunShellScript \
+            --parameters "$PARAMS" \
+            --query Command.CommandId --output text)
+
+          STATUS=0
+          aws ssm wait command-executed \
+            --command-id "$COMMAND_ID" --instance-id "$EC2_INSTANCE_ID" || STATUS=$?
+
+          aws ssm get-command-invocation \
+            --command-id "$COMMAND_ID" --instance-id "$EC2_INSTANCE_ID" \
+            --query '[Status, StandardOutputContent, StandardErrorContent]' --output text
+
+          exit $STATUS
