@@ -1,0 +1,2788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SANDEEP TRADERS — Premium Dry Chilli Wholesale &amp; Retail</title>
+  <meta name="description" content="SANDEEP TRADERS — Premium quality dry chillies wholesale and retail trading by SANDEEP. Connecting quality farmers, trusted suppliers, and global buyers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-obsidian: #0f0809;
+      --bg-velvet: #1a0b0e;
+      --bg-maroon: #3b0a12;
+      --bg-maroon-deep: #28060c;
+      --chilli-red: #a91b24;
+      --chilli-crimson: #c8232c;
+      --chilli-bright: #e03a3e;
+      --cream: #faf4ea;
+      --cream-warm: #f2e6d3;
+      --cream-muted: #d6c5ad;
+      --gold: #d4af37;
+      --gold-light: #eccb67;
+      --gold-dark: #9c7a1c;
+      --ink-dark: #1d1012;
+      --ink-muted: #5b4346;
+      --border-gold: rgba(212, 175, 55, 0.28);
+      --border-light: rgba(250, 244, 234, 0.14);
+      --shadow-luxury: 0 24px 60px rgba(10, 3, 5, 0.45);
+      --shadow-card: 0 14px 36px rgba(29, 16, 18, 0.12);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      --transition: 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 86px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--cream);
+      color: var(--ink-dark);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1240px, 92vw);
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 96px 0;
+      position: relative;
+    }
+
+    .section-dark {
+      background: radial-gradient(circle at 18% 12%, rgba(169, 27, 36, 0.22), transparent 45%),
+                  radial-gradient(circle at 85% 80%, rgba(212, 175, 55, 0.12), transparent 40%),
+                  linear-gradient(160deg, var(--bg-obsidian) 0%, var(--bg-velvet) 55%, var(--bg-maroon-deep) 100%);
+      color: var(--cream);
+    }
+
+    .section-cream {
+      background: linear-gradient(180deg, var(--cream) 0%, var(--cream-warm) 100%);
+      color: var(--ink-dark);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+
+    .section-cream .eyebrow {
+      color: var(--chilli-red);
+    }
+
+    .section-cream .eyebrow::before {
+      background: linear-gradient(90deg, var(--chilli-red), transparent);
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 4vw, 3.35rem);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.01em;
+      margin-bottom: 16px;
+    }
+
+    .section-subtitle {
+      font-size: 1.03rem;
+      max-width: 66ch;
+      opacity: 0.85;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      letter-spacing: 0.02em;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform var(--transition), box-shadow var(--transition), background var(--transition), border-color var(--transition), color var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 52%, var(--gold-dark) 100%);
+      color: #16090b;
+      box-shadow: 0 10px 26px rgba(212, 175, 55, 0.28);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(212, 175, 55, 0.42);
+    }
+
+    .btn-crimson {
+      background: linear-gradient(135deg, var(--chilli-crimson) 0%, var(--chilli-red) 60%, var(--bg-maroon) 100%);
+      color: var(--cream);
+      border-color: rgba(212, 175, 55, 0.25);
+      box-shadow: 0 10px 24px rgba(169, 27, 36, 0.28);
+    }
+
+    .btn-crimson:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(169, 27, 36, 0.42);
+    }
+
+    .btn-outline-gold {
+      background: rgba(250, 244, 234, 0.04);
+      color: var(--cream);
+      border-color: rgba(212, 175, 55, 0.5);
+    }
+
+    .btn-outline-gold:hover {
+      background: rgba(212, 175, 55, 0.14);
+      border-color: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-dark {
+      background: transparent;
+      color: var(--chilli-red);
+      border-color: rgba(169, 27, 36, 0.35);
+    }
+
+    .btn-outline-dark:hover {
+      background: var(--chilli-red);
+      color: var(--cream);
+      border-color: var(--chilli-red);
+    }
+
+    /* Top Export Announcement Bar */
+    .topbar {
+      background: #090405;
+      color: var(--cream-muted);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+      font-size: 0.78rem;
+      padding: 8px 0;
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .topbar-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--gold-light);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7);
+      animation: pulse 2.2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.65); }
+      70% { box-shadow: 0 0 0 8px rgba(212, 175, 55, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(15, 8, 9, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-gold);
+      transition: background var(--transition), box-shadow var(--transition);
+    }
+
+    .navbar.scrolled {
+      background: rgba(15, 8, 9, 0.96);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.38);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 78px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(145deg, var(--chilli-crimson), var(--bg-maroon));
+      border: 1px solid rgba(212, 175, 55, 0.55);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 20px rgba(169, 27, 36, 0.35);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.42rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--cream);
+    }
+
+    .brand-tagline {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.89rem;
+      font-weight: 500;
+      color: var(--cream-muted);
+      position: relative;
+      padding: 6px 0;
+      transition: color var(--transition);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), var(--chilli-bright));
+      transition: width var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--cream);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nav-quote-btn {
+      padding: 10px 20px;
+      font-size: 0.86rem;
+    }
+
+    .mobile-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--border-gold);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--cream);
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: calc(100vh - 110px);
+      display: flex;
+      align-items: center;
+      padding: 72px 0 88px;
+      background:
+        radial-gradient(circle at 75% 32%, rgba(200, 35, 44, 0.28), transparent 46%),
+        radial-gradient(circle at 12% 78%, rgba(212, 175, 55, 0.14), transparent 42%),
+        linear-gradient(135deg, #0b0506 0%, #1c090d 48%, #2e0911 100%);
+      color: var(--cream);
+      overflow: hidden;
+    }
+
+    .hero-grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 54px;
+      align-items: center;
+    }
+
+    .owner-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.38);
+      color: var(--gold-light);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 22px;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.85rem, 5.8vw, 5rem);
+      font-weight: 700;
+      line-height: 0.98;
+      letter-spacing: 0.01em;
+      margin-bottom: 22px;
+      background: linear-gradient(180deg, #fffaf2 15%, #ead8b8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-title span {
+      display: block;
+      background: linear-gradient(120deg, var(--gold-light), var(--gold), #f59c6c);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.06rem, 1.8vw, 1.28rem);
+      color: var(--cream-muted);
+      max-width: 54ch;
+      margin-bottom: 32px;
+      font-weight: 400;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 42px;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(250, 244, 234, 0.14);
+    }
+
+    .hero-metric strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      line-height: 1.05;
+    }
+
+    .hero-metric span {
+      font-size: 0.8rem;
+      color: var(--cream-muted);
+      letter-spacing: 0.02em;
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-frame {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(212, 175, 55, 0.38);
+      box-shadow: var(--shadow-luxury);
+      background: var(--bg-maroon-deep);
+      aspect-ratio: 4 / 4.55;
+    }
+
+    .hero-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.9s ease;
+    }
+
+    .hero-frame:hover img {
+      transform: scale(1.04);
+    }
+
+    .hero-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(15, 8, 9, 0.08) 35%, rgba(15, 8, 9, 0.86) 100%);
+      pointer-events: none;
+    }
+
+    .hero-caption-card {
+      position: absolute;
+      left: 20px;
+      right: 20px;
+      bottom: 20px;
+      z-index: 3;
+      padding: 18px 20px;
+      border-radius: 16px;
+      background: rgba(15, 8, 9, 0.82);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(212, 175, 55, 0.32);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-caption-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      color: var(--cream);
+      margin-bottom: 2px;
+    }
+
+    .hero-caption-card p {
+      font-size: 0.78rem;
+      color: var(--cream-muted);
+    }
+
+    .hero-seal {
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .hero-seal strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.88rem;
+      color: var(--gold-light);
+    }
+
+    .hero-seal span {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--cream-muted);
+    }
+
+    .floating-chip {
+      position: absolute;
+      top: 22px;
+      right: -14px;
+      z-index: 4;
+      background: linear-gradient(135deg, var(--chilli-crimson), var(--bg-maroon));
+      border: 1px solid rgba(212, 175, 55, 0.55);
+      color: var(--cream);
+      padding: 12px 18px;
+      border-radius: 14px;
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.4);
+      animation: floatY 5s ease-in-out infinite;
+    }
+
+    .floating-chip strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--gold-light);
+    }
+
+    .floating-chip span {
+      font-size: 0.74rem;
+      opacity: 0.9;
+    }
+
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    /* About Section */
+    .about-layout {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .about-media {
+      position: relative;
+    }
+
+    .about-image-wrap {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(169, 27, 36, 0.22);
+      box-shadow: var(--shadow-card);
+      aspect-ratio: 4 / 4.2;
+      background: var(--bg-maroon);
+    }
+
+    .about-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-quote-box {
+      position: relative;
+      margin: -56px 24px 0 24px;
+      padding: 22px 24px;
+      border-radius: var(--radius-md);
+      background: var(--bg-obsidian);
+      color: var(--cream);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      box-shadow: 0 18px 36px rgba(15, 8, 9, 0.28);
+    }
+
+    .about-quote-box p {
+      font-family: var(--font-display);
+      font-size: 1.24rem;
+      font-style: italic;
+      line-height: 1.38;
+      margin-bottom: 8px;
+      color: var(--cream);
+    }
+
+    .about-quote-box span {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      color: var(--gold-light);
+      text-transform: uppercase;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .pillar-card {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(169, 27, 36, 0.14);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-card);
+      border-color: rgba(212, 175, 55, 0.55);
+    }
+
+    .pillar-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--chilli-red), var(--bg-maroon));
+      color: var(--gold-light);
+      display: grid;
+      place-items: center;
+      margin-bottom: 12px;
+      font-weight: 700;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+    }
+
+    .pillar-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--bg-maroon-deep);
+    }
+
+    .pillar-card p {
+      font-size: 0.87rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    /* Products Section */
+    .section-head-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .filter-btn {
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      background: rgba(250, 244, 234, 0.05);
+      color: var(--cream-muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #18090b;
+      border-color: transparent;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 26px;
+    }
+
+    .product-card {
+      background: linear-gradient(165deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.02) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.24);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .product-card:hover {
+      transform: translateY(-7px);
+      border-color: rgba(212, 175, 55, 0.65);
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.42);
+    }
+
+    .product-media {
+      position: relative;
+      height: 230px;
+      background: #17090b;
+      overflow: hidden;
+    }
+
+    .product-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.65s ease;
+    }
+
+    .product-card:hover .product-media img {
+      transform: scale(1.07);
+    }
+
+    .product-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 50%, rgba(15, 8, 9, 0.85) 100%);
+    }
+
+    .stock-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 2;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(15, 8, 9, 0.82);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--gold-light);
+    }
+
+    .origin-badge {
+      position: absolute;
+      bottom: 12px;
+      left: 14px;
+      z-index: 2;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--cream);
+      letter-spacing: 0.04em;
+    }
+
+    .product-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-title {
+      font-family: var(--font-display);
+      font-size: 1.56rem;
+      font-weight: 700;
+      color: var(--cream);
+      margin-bottom: 12px;
+      line-height: 1.15;
+    }
+
+    .spec-list {
+      display: grid;
+      gap: 9px;
+      padding: 14px;
+      border-radius: 12px;
+      background: rgba(10, 4, 5, 0.45);
+      border: 1px solid rgba(250, 244, 234, 0.08);
+      margin-bottom: 18px;
+      font-size: 0.84rem;
+    }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .spec-label {
+      color: var(--cream-muted);
+      font-size: 0.78rem;
+    }
+
+    .spec-value {
+      font-weight: 600;
+      color: var(--cream);
+      text-align: right;
+    }
+
+    .heat-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-left: 6px;
+    }
+
+    .heat-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: rgba(250, 244, 234, 0.2);
+    }
+
+    .heat-dot.filled {
+      background: #ef4444;
+      box-shadow: 0 0 6px rgba(239, 68, 68, 0.7);
+    }
+
+    .product-footer {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid rgba(250, 244, 234, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .price-box small {
+      display: block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--cream-muted);
+    }
+
+    .price-box strong {
+      font-family: var(--font-mono);
+      font-size: 1.24rem;
+      color: var(--gold-light);
+    }
+
+    /* Market Price Dashboard */
+    .market-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      padding: 16px 22px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, rgba(169, 27, 36, 0.12), rgba(212, 175, 55, 0.14));
+      border: 1px solid rgba(169, 27, 36, 0.25);
+      margin-bottom: 26px;
+    }
+
+    .demo-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--bg-maroon);
+      color: var(--gold-light);
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+    }
+
+    .market-meta {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    .market-card {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(59, 10, 18, 0.14);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+    }
+
+    .market-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 720px;
+    }
+
+    .market-table thead {
+      background: linear-gradient(90deg, var(--bg-obsidian), var(--bg-maroon));
+      color: var(--cream);
+    }
+
+    .market-table th {
+      text-align: left;
+      padding: 16px 20px;
+      font-size: 0.78rem;
+      font-family: var(--font-mono);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    .market-table td {
+      padding: 16px 20px;
+      border-bottom: 1px solid rgba(59, 10, 18, 0.08);
+      font-size: 0.94rem;
+      vertical-align: middle;
+    }
+
+    .market-table tbody tr {
+      transition: background 0.2s ease;
+    }
+
+    .market-table tbody tr:hover {
+      background: rgba(242, 230, 211, 0.45);
+    }
+
+    .market-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .mono-price {
+      font-family: var(--font-mono);
+      font-weight: 600;
+    }
+
+    .avg-pill {
+      display: inline-block;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(169, 27, 36, 0.1);
+      color: var(--chilli-red);
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    .api-note-footer {
+      padding: 14px 20px;
+      background: rgba(242, 230, 211, 0.55);
+      border-top: 1px solid rgba(59, 10, 18, 0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .api-note-footer code {
+      font-family: var(--font-mono);
+      background: rgba(29, 16, 18, 0.08);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      color: var(--bg-maroon);
+    }
+
+    /* Wholesale & Retail Split Desk */
+    .trade-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+      margin-top: 38px;
+    }
+
+    .trade-panel {
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .trade-panel.wholesale {
+      background: linear-gradient(155deg, rgba(90, 16, 27, 0.55) 0%, rgba(18, 9, 11, 0.92) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.48);
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .trade-panel.retail {
+      background: linear-gradient(155deg, rgba(250, 244, 234, 0.08) 0%, rgba(25, 11, 13, 0.88) 100%);
+      border: 1px solid rgba(250, 244, 234, 0.22);
+    }
+
+    .panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .panel-header h3 {
+      font-family: var(--font-display);
+      font-size: 1.95rem;
+      color: var(--cream);
+      line-height: 1.1;
+    }
+
+    .discount-chip {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #16090b;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    .retail-chip {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(250, 244, 234, 0.12);
+      border: 1px solid rgba(250, 244, 234, 0.25);
+      color: var(--cream);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      white-space: nowrap;
+    }
+
+    .field-group {
+      display: grid;
+      gap: 8px;
+    }
+
+    .field-group label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--cream-muted);
+      letter-spacing: 0.02em;
+    }
+
+    .dark-input, .dark-select {
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: 12px;
+      background: rgba(10, 4, 5, 0.68);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      color: var(--cream);
+      outline: none;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .dark-input:focus, .dark-select:focus {
+      border-color: var(--gold-light);
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.16);
+    }
+
+    .qty-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .qty-chip {
+      padding: 7px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--cream);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .qty-chip:hover,
+    .qty-chip.active {
+      background: var(--gold);
+      color: #16090b;
+      border-color: var(--gold);
+      font-weight: 700;
+    }
+
+    .calc-summary {
+      background: rgba(9, 4, 5, 0.62);
+      border: 1px solid rgba(212, 175, 55, 0.22);
+      border-radius: 14px;
+      padding: 18px;
+      display: grid;
+      gap: 9px;
+      font-size: 0.9rem;
+    }
+
+    .calc-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--cream-muted);
+    }
+
+    .calc-row.discount {
+      color: #6ee7b7;
+      font-weight: 600;
+    }
+
+    .calc-row.total {
+      padding-top: 10px;
+      border-top: 1px solid rgba(250, 244, 234, 0.14);
+      color: var(--cream);
+      font-size: 1.08rem;
+      font-weight: 700;
+    }
+
+    .calc-row.total strong {
+      font-family: var(--font-mono);
+      font-size: 1.32rem;
+      color: var(--gold-light);
+    }
+
+    /* Order Form Section */
+    .order-layout {
+      display: grid;
+      grid-template-columns: 1.22fr 0.78fr;
+      gap: 32px;
+      align-items: start;
+      margin-top: 36px;
+    }
+
+    .order-form-card {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      border: 1px solid rgba(59, 10, 18, 0.14);
+      box-shadow: var(--shadow-card);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .form-field {
+      display: grid;
+      gap: 7px;
+    }
+
+    .form-field.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-field label {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--bg-maroon-deep);
+    }
+
+    .light-input, .light-select, .light-textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 11px;
+      border: 1px solid rgba(59, 10, 18, 0.22);
+      background: #fffdf9;
+      color: var(--ink-dark);
+      outline: none;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .light-input:focus, .light-select:focus, .light-textarea:focus {
+      border-color: var(--chilli-red);
+      box-shadow: 0 0 0 3px rgba(169, 27, 36, 0.12);
+    }
+
+    .light-textarea {
+      min-height: 96px;
+      resize: vertical;
+    }
+
+    .order-summary-card {
+      background: linear-gradient(165deg, var(--bg-obsidian), var(--bg-maroon-deep));
+      color: var(--cream);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      box-shadow: var(--shadow-luxury);
+      position: sticky;
+      top: 100px;
+    }
+
+    .order-summary-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      margin-bottom: 6px;
+    }
+
+    .demo-disclaimer-box {
+      margin-top: 18px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px dashed rgba(212, 175, 55, 0.45);
+      font-size: 0.8rem;
+      color: var(--cream-muted);
+      line-height: 1.5;
+    }
+
+    .confirmation-box {
+      display: none;
+      margin-top: 24px;
+      padding: 24px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #ecfdf5, #fefce8);
+      border: 1px solid #10b981;
+      color: #064e3b;
+      animation: fadeSlideIn 0.4s ease;
+    }
+
+    .confirmation-box.visible {
+      display: block;
+    }
+
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .confirmation-box h4 {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      color: #065f46;
+      margin-bottom: 8px;
+    }
+
+    .confirmation-details {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 18px;
+      margin: 14px 0;
+      font-size: 0.88rem;
+    }
+
+    .demo-warning-pill {
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: #fffbeb;
+      border: 1px solid #f59e0b;
+      color: #92400e;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 32px;
+      margin-top: 38px;
+    }
+
+    .contact-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 18px;
+      margin: 24px 0 28px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(10, 4, 5, 0.42);
+      border: 1px solid rgba(250, 244, 234, 0.09);
+    }
+
+    .contact-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(212, 175, 55, 0.14);
+      color: var(--gold-light);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .contact-item small {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .contact-item strong {
+      display: block;
+      font-size: 0.98rem;
+      color: var(--cream);
+      margin-top: 2px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn-whatsapp {
+      background: linear-gradient(135deg, #25d366, #128c7e);
+      color: #ffffff;
+      box-shadow: 0 10px 26px rgba(18, 140, 126, 0.32);
+    }
+
+    .btn-whatsapp:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(18, 140, 126, 0.46);
+    }
+
+    .location-panel {
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.16), transparent 52%),
+                  rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+    }
+
+    .map-placeholder {
+      border-radius: 16px;
+      padding: 26px;
+      min-height: 220px;
+      background:
+        linear-gradient(rgba(212, 175, 55, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(212, 175, 55, 0.08) 1px, transparent 1px),
+        #130709;
+      background-size: 28px 28px;
+      border: 1px dashed rgba(212, 175, 55, 0.42);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+    }
+
+    .map-pin {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(200, 35, 44, 0.22);
+      border: 1px solid var(--gold);
+      display: grid;
+      place-items: center;
+      color: var(--gold-light);
+    }
+
+    /* Footer */
+    footer {
+      background: #080304;
+      color: var(--cream-muted);
+      border-top: 1px solid rgba(212, 175, 55, 0.22);
+      padding: 40px 0 28px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(250, 244, 234, 0.09);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.88rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-light);
+    }
+
+    .footer-bottom {
+      padding-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.8rem;
+      opacity: 0.8;
+    }
+
+    /* Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1060px) {
+      .hero-inner,
+      .about-layout,
+      .order-layout,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .floating-chip {
+        right: 14px;
+      }
+
+      .order-summary-card {
+        position: static;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .nav-links {
+        position: fixed;
+        top: 78px;
+        left: 0;
+        right: 0;
+        background: rgba(15, 8, 9, 0.98);
+        border-bottom: 1px solid var(--border-gold);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 6vw 28px;
+        gap: 14px;
+        transform: translateY(-130%);
+        opacity: 0;
+        pointer-events: none;
+        transition: transform 0.35s ease, opacity 0.3s ease;
+      }
+
+      .nav-links.open {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .mobile-toggle {
+        display: inline-flex;
+      }
+
+      .trade-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .section {
+        padding: 68px 0;
+      }
+
+      .products-grid,
+      .pillars-grid,
+      .form-grid,
+      .confirmation-details {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-metrics {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .nav-quote-btn {
+        display: none;
+      }
+
+      .order-form-card,
+      .trade-panel,
+      .contact-card,
+      .location-panel {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Utility Strip -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-badge">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>DIRECT SPICE ORIGIN SOURCING &bull; BULK &amp; RETAIL TRADING</span>
+      </div>
+      <div>
+        <span>10% Automatic Wholesale Discount on Eligible Orders (&ge; 100 kg)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- A. Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="SANDEEP TRADERS Home">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M16.5 4.2C17.2 3.1 18.6 2.5 20 2.7C19.2 3.8 18.7 5.2 18.5 6.4" stroke="#eccb67" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M17.8 6.4C19.4 8.5 18.8 12.8 15.2 16.5C11.9 19.9 6.6 21.4 3.4 20.5C5.2 18.9 6.4 16.9 7.8 14.3C9.8 10.6 12.6 6.2 17.8 6.4Z" fill="#eccb67"/>
+            <path d="M14.8 9.2C12.8 11.4 11.3 14.1 9.8 16.5" stroke="#5a101b" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">SANDEEP TRADERS</span>
+          <span class="brand-tagline">Dry Chilli Merchants</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#market-prices">Market Prices</a></li>
+          <li><a href="#wholesale-orders">Wholesale Orders</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#order-form" class="btn btn-gold nav-quote-btn">Get a Quote</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- B. Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div>
+          <div class="owner-pill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+            </svg>
+            <span>A Trusted Trading Business by SANDEEP</span>
+          </div>
+
+          <h1 class="hero-title">
+            PREMIUM QUALITY
+            <span>DRY CHILLIES</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Connecting Quality Farmers, Trusted Suppliers &amp; Global Buyers.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#products" class="btn btn-gold">
+              <span>Shop Now</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#wholesale-orders" class="btn btn-outline-gold">
+              <span>Explore Wholesale</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <strong>6+ Origins</strong>
+              <span>Sannam, Teja, Byadgi, Mundu, Guntur &amp; Kashmiri</span>
+            </div>
+            <div class="hero-metric">
+              <strong>10% Off</strong>
+              <span>Automatic Bulk Wholesale Discount (&ge; 100 kg)</span>
+            </div>
+            <div class="hero-metric">
+              <strong>100% Graded</strong>
+              <span>Moisture, ASTA Color &amp; Pungency Checked</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="floating-chip">
+            <strong>EXPORT &amp; MANDI DIRECT</strong>
+            <span>Hotels &bull; Food Brands &bull; Retail</span>
+          </div>
+          <div class="hero-frame">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Dried_Chillies_at_Grandhasiri_Village_in_Guntur_district.JPG?width=1200"
+              alt="Sun-dried red chillies sourced from Guntur farms for SANDEEP TRADERS"
+              data-fallback-key="hero"
+              loading="eager"
+            />
+            <div class="hero-caption-card">
+              <div>
+                <h3>Sun-Cured Harvest Lots</h3>
+                <p>Hand-sorted pods packed in moisture-locked jute &amp; food-grade liners.</p>
+              </div>
+              <div class="hero-seal">
+                <strong>&le; 11%</strong>
+                <span>Moisture</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. About SANDEEP TRADERS -->
+    <section class="section section-cream" id="about">
+      <div class="container about-layout">
+        <div class="about-media reveal">
+          <div class="about-image-wrap">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Dried_Capsicum_annuum-Red_Chilli_Pepper_on_Nanglo.jpg?width=900"
+              alt="Graded whole dry red chillies inspected for color and pod integrity"
+              data-fallback-key="about"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-quote-box">
+            <p>&ldquo;Every consignment carries our name. From single-kilogram retail packs to multi-tonne wholesale dispatches, quality never bends.&rdquo;</p>
+            <span>&mdash; SANDEEP, Founder &amp; Proprietor</span>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <span class="eyebrow">About SANDEEP TRADERS</span>
+          <h2 class="section-heading">Built on Direct Farm Sourcing &amp; Uncompromising Spice Integrity</h2>
+          <p class="section-subtitle">
+            <strong>SANDEEP TRADERS</strong>, led by <strong>SANDEEP</strong>, is a dedicated dry chilli wholesale and retail trading enterprise serving retail households, luxury hotels, restaurants, spice processors, food manufacturers, and regional distributors with consistent quality and transparent market pricing.
+          </p>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <div class="pillar-icon">01</div>
+              <h3>Premium Quality Sourcing</h3>
+              <p>Direct procurement from trusted growers across Guntur, Byadagi, Ramanathapuram, and Kashmir spice belts.</p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-icon">02</div>
+              <h3>Wholesale &amp; Retail Distribution</h3>
+              <p>Flexible fulfillment spanning 1 kg household orders to palletized bulk sacks for HoReCa and manufacturers.</p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-icon">03</div>
+              <h3>Customer Satisfaction</h3>
+              <p>Transparent lot specifications, honest weights, competitive mandi-aligned pricing, and responsive service.</p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-icon">04</div>
+              <h3>Reliable Supply Chain</h3>
+              <p>Climate-aware storage and cold-vault preservation ensure year-round availability and vibrant pod freshness.</p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-icon">05</div>
+              <h3>Quality Assurance</h3>
+              <p>Each batch undergoes visual sorting, stemless/with-stem grading, ASTA color verification, and moisture checks.</p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-icon">06</div>
+              <h3>Trusted Partnership</h3>
+              <p>Long-standing buyer relationships built on punctual dispatch, batch traceability, and clear documentation.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Dry Chilli Products -->
+    <section class="section section-dark" id="products">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <div>
+            <span class="eyebrow">Export &amp; Domestic Portfolio</span>
+            <h2 class="section-heading">Signature Dry Chilli Varieties</h2>
+            <p class="section-subtitle">
+              Inspect ASTA colour grades, Scoville heat levels, indicative sample pricing per KG, and ready warehouse stock across our six flagship cultivars.
+            </p>
+          </div>
+
+          <div class="filter-pills" role="group" aria-label="Filter Chilli Varieties">
+            <button class="filter-btn active" data-filter="all">All Varieties (6)</button>
+            <button class="filter-btn" data-filter="high-heat">High Heat</button>
+            <button class="filter-btn" data-filter="high-color">Rich Color</button>
+            <button class="filter-btn" data-filter="mild-aromatic">Mild &amp; Aromatic</button>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <!-- E. Daily Market Price Section -->
+    <section class="section section-cream" id="market-prices">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <div>
+            <span class="eyebrow">Reference Rate Card</span>
+            <h2 class="section-heading">Daily Dry Chilli Market Price Dashboard</h2>
+            <p class="section-subtitle">
+              Structured price telemetry displaying indicative minimum, maximum, and average per-kilogram trading ranges across major varieties.
+            </p>
+          </div>
+          <button class="btn btn-outline-dark" id="refreshDemoRatesBtn" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+            <span>Simulate Demo Refresh</span>
+          </button>
+        </div>
+
+        <div class="market-banner reveal">
+          <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+            <span class="demo-tag">DEMO DATA ONLY &bull; NOT LIVE MANDI FEED</span>
+            <span style="font-size:0.9rem; font-weight:600; color:var(--bg-maroon);">Sample Reference Rates for Demonstration</span>
+          </div>
+          <div class="market-meta" id="marketLastUpdated">
+            Last Updated: Loading...
+          </div>
+        </div>
+
+        <div class="market-card reveal">
+          <div class="table-scroll">
+            <table class="market-table" aria-label="Daily Dry Chilli Demo Market Prices">
+              <thead>
+                <tr>
+                  <th>Product Name</th>
+                  <th>Grade / Benchmark</th>
+                  <th>Min Price / KG</th>
+                  <th>Max Price / KG</th>
+                  <th>Average Price / KG</th>
+                  <th>Last Updated (Demo)</th>
+                </tr>
+              </thead>
+              <tbody id="marketTableBody"></tbody>
+            </table>
+          </div>
+          <div class="api-note-footer">
+            <span>Architecture Ready: Powered by modular <code>MarketPriceService.fetchMarketPrices()</code> with API endpoint hook.</span>
+            <span>All displayed prices are clearly labelled <strong>Demo Sample Rates</strong>.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Wholesale & Retail Orders -->
+    <section class="section section-dark" id="wholesale-orders">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Dual Trading Channels</span>
+          <h2 class="section-heading">Wholesale &amp; Retail Order Desk</h2>
+          <p class="section-subtitle">
+            Choose the buying desk tailored to your volume. Wholesale accounts unlock special tiered rates plus an automatic 10% bulk discount on eligible orders of 100 kg or more.
+          </p>
+        </div>
+
+        <div class="trade-grid">
+          <!-- Wholesale Panel -->
+          <div class="trade-panel wholesale reveal">
+            <div class="panel-header">
+              <div>
+                <span class="eyebrow" style="margin-bottom:6px;">For Distributors, HoReCa &amp; Factories</span>
+                <h3>Wholesale Buyers</h3>
+              </div>
+              <span class="discount-chip">AUTO 10% BULK OFF (&ge; 100 kg)</span>
+            </div>
+
+            <div class="field-group">
+              <label for="wsProduct">Select Chilli Variety</label>
+              <select class="dark-select" id="wsProduct"></select>
+            </div>
+
+            <div class="field-group">
+              <label>Quick Bulk Quantity Presets (KG)</label>
+              <div class="qty-chips" id="wsPresets">
+                <button type="button" class="qty-chip" data-qty="50">50 kg</button>
+                <button type="button" class="qty-chip active" data-qty="100">100 kg</button>
+                <button type="button" class="qty-chip" data-qty="250">250 kg</button>
+                <button type="button" class="qty-chip" data-qty="500">500 kg</button>
+                <button type="button" class="qty-chip" data-qty="1000">1,000 kg</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="wsQty">Custom Bulk Quantity (KG)</label>
+              <input type="number" id="wsQty" class="dark-input" min="25" step="5" value="100" />
+            </div>
+
+            <div class="calc-summary" id="wsCalcBox">
+              <div class="calc-row">
+                <span>Special Wholesale Rate / KG</span>
+                <span class="mono-price" id="wsUnitRate">₹0</span>
+              </div>
+              <div class="calc-row">
+                <span>Gross Wholesale Subtotal</span>
+                <span class="mono-price" id="wsSubtotal">₹0</span>
+              </div>
+              <div class="calc-row discount" id="wsDiscountRow">
+                <span>Bulk Order Discount (10% Eligible)</span>
+                <span class="mono-price" id="wsDiscount">- ₹0</span>
+              </div>
+              <div class="calc-row total">
+                <span>Estimated Wholesale Total</span>
+                <strong id="wsTotal">₹0</strong>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-gold" id="wsProceedBtn">
+              Request a Bulk Quotation
+            </button>
+          </div>
+
+          <!-- Retail Panel -->
+          <div class="trade-panel retail reveal">
+            <div class="panel-header">
+              <div>
+                <span class="eyebrow" style="margin-bottom:6px;">For Homes, Boutique Kitchens &amp; Chefs</span>
+                <h3>Retail Buyers</h3>
+              </div>
+              <span class="retail-chip">1 KG &ndash; 99 KG PACKS</span>
+            </div>
+
+            <div class="field-group">
+              <label for="rtProduct">Select Chilli Variety</label>
+              <select class="dark-select" id="rtProduct"></select>
+            </div>
+
+            <div class="field-group">
+              <label>Quick Retail Pack Presets (KG)</label>
+              <div class="qty-chips" id="rtPresets">
+                <button type="button" class="qty-chip" data-qty="1">1 kg</button>
+                <button type="button" class="qty-chip active" data-qty="5">5 kg</button>
+                <button type="button" class="qty-chip" data-qty="10">10 kg</button>
+                <button type="button" class="qty-chip" data-qty="20">20 kg</button>
+                <button type="button" class="qty-chip" data-qty="50">50 kg</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="rtQty">Select Quantity (KG)</label>
+              <input type="number" id="rtQty" class="dark-input" min="1" max="99" step="1" value="5" />
+            </div>
+
+            <div class="calc-summary">
+              <div class="calc-row">
+                <span>Retail Price / KG</span>
+                <span class="mono-price" id="rtUnitRate">₹0</span>
+              </div>
+              <div class="calc-row">
+                <span>Packaging</span>
+                <span>Food-Grade Aroma Sealed Pouch</span>
+              </div>
+              <div class="calc-row">
+                <span>Selected Quantity</span>
+                <span class="mono-price" id="rtQtyLabel">5 kg</span>
+              </div>
+              <div class="calc-row total">
+                <span>Estimated Retail Total</span>
+                <strong id="rtTotal">₹0</strong>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-crimson" id="rtProceedBtn">
+              Place Order
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. Order Form -->
+    <section class="section section-cream" id="order-form">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Direct Order &amp; Enquiry</span>
+          <h2 class="section-heading">Submit Your Dry Chilli Order</h2>
+          <p class="section-subtitle">
+            Complete the form below to generate an instant order summary and confirmation preview. Eligible Wholesale orders of 100 kg or more automatically receive a 10% bulk discount.
+          </p>
+        </div>
+
+        <div class="order-layout">
+          <div class="order-form-card reveal">
+            <form id="tradeOrderForm" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="custName">Customer Name *</label>
+                  <input type="text" id="custName" name="custName" class="light-input" placeholder="e.g., Rajesh Verma / Spice Craft Foods" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="custPhone">Mobile Number *</label>
+                  <input type="tel" id="custPhone" name="custPhone" class="light-input" placeholder="e.g., +91 98XXX XXXXX" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="custEmail">Email *</label>
+                  <input type="email" id="custEmail" name="custEmail" class="light-input" placeholder="e.g., buyer@company.com" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="custType">Customer Type *</label>
+                  <select id="custType" name="custType" class="light-select" required>
+                    <option value="Wholesale">Wholesale Buyer (10% Off &ge; 100 kg)</option>
+                    <option value="Retail">Retail Customer</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="orderProduct">Product Selection *</label>
+                  <select id="orderProduct" name="orderProduct" class="light-select" required></select>
+                </div>
+
+                <div class="form-field">
+                  <label for="orderQty">Quantity in KG *</label>
+                  <input type="number" id="orderQty" name="orderQty" class="light-input" min="1" step="1" value="100" required />
+                </div>
+
+                <div class="form-field full">
+                  <label for="deliveryAddress">Delivery Address *</label>
+                  <textarea id="deliveryAddress" name="deliveryAddress" class="light-textarea" placeholder="Full street address, city, state, and PIN/postal code" required></textarea>
+                </div>
+              </div>
+
+              <div style="margin-top: 22px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap;">
+                <span style="font-size:0.82rem; color:var(--ink-muted);">Instant live calculation &bull; Frontend Demo Mode</span>
+                <button type="submit" class="btn btn-crimson">Submit Order</button>
+              </div>
+            </form>
+
+            <div class="confirmation-box" id="orderConfirmation" role="status" aria-live="polite">
+              <h4>Order Request Confirmed (Demo Preview)</h4>
+              <p>Thank you for submitting your order enquiry to <strong>SANDEEP TRADERS</strong>. Below is your generated order summary:</p>
+              <div class="confirmation-details" id="confirmationDetails"></div>
+              <div class="demo-warning-pill">
+                Frontend Demo Notice: This is a frontend-only demonstration without a connected backend server. No real order has been placed, stored, or billed.
+              </div>
+            </div>
+          </div>
+
+          <aside class="order-summary-card reveal" aria-label="Live Order Calculation">
+            <span class="eyebrow" style="margin-bottom:8px;">Live Estimate</span>
+            <h3>Order Summary</h3>
+            <p style="font-size:0.86rem; color:var(--cream-muted); margin-bottom:20px;">
+              Updates automatically as you adjust customer type, product, or quantity.
+            </p>
+
+            <div class="calc-summary">
+              <div class="calc-row">
+                <span>Selected Product</span>
+                <span id="formSumProduct" style="font-weight:600; color:var(--cream);">Sannam S4 Dry Chilli</span>
+              </div>
+              <div class="calc-row">
+                <span>Buyer Channel</span>
+                <span id="formSumType" class="mono-price">Wholesale</span>
+              </div>
+              <div class="calc-row">
+                <span>Applicable Rate / KG</span>
+                <span id="formSumUnit" class="mono-price">₹225</span>
+              </div>
+              <div class="calc-row">
+                <span>Quantity</span>
+                <span id="formSumQty" class="mono-price">100 kg</span>
+              </div>
+              <div class="calc-row">
+                <span>Subtotal</span>
+                <span id="formSumSubtotal" class="mono-price">₹22,500</span>
+              </div>
+              <div class="calc-row discount" id="formSumDiscountRow">
+                <span>Bulk Discount (10% Off)</span>
+                <span id="formSumDiscount" class="mono-price">- ₹2,250</span>
+              </div>
+              <div class="calc-row total">
+                <span>Estimated Payable</span>
+                <strong id="formSumTotal">₹20,250</strong>
+              </div>
+            </div>
+
+            <p id="discountHint" style="margin-top:14px; font-size:0.82rem; color:var(--gold-light);"></p>
+
+            <div class="demo-disclaimer-box">
+              <strong>Demo Note:</strong> Indicative demo pricing shown for interactive frontend evaluation. Final bulk contracts are confirmed directly by <strong>SANDEEP</strong> based on daily lot quality and freight terms.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Contact Section -->
+    <section class="section section-dark" id="contact">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Direct Trade Desk</span>
+          <h2 class="section-heading">Connect With SANDEEP TRADERS</h2>
+          <p class="section-subtitle">
+            For bulk lot samples, daily mandi dispatches, hotel &amp; manufacturer supply agreements, or retail enquiries, reach out directly using the placeholder trade contact details below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <h3 style="font-family:var(--font-display); font-size:1.85rem; color:var(--cream);">Business &amp; Proprietor Details</h3>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">ST</div>
+                <div>
+                  <small>Business Name &amp; Owner</small>
+                  <strong>SANDEEP TRADERS &mdash; Proprietor: SANDEEP</strong>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <small>Phone / WhatsApp (Editable Placeholder)</small>
+                  <strong>+91 98000 00000 (Placeholder Contact Number)</strong>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <small>Trade Email (Editable Placeholder)</small>
+                  <strong>sales@sandeeptraders.example (Placeholder Email)</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a
+                class="btn btn-whatsapp"
+                href="https://wa.me/919800000000?text=Hello%20SANDEEP%20TRADERS%2C%20I%20would%20like%20to%20enquire%20about%20dry%20chilli%20wholesale%20%2F%20retail%20pricing."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp Enquiry
+              </a>
+              <a
+                class="btn btn-gold"
+                href="mailto:sales@sandeeptraders.example?subject=Dry%20Chilli%20Trade%20Enquiry%20-%20SANDEEP%20TRADERS&body=Hello%20SANDEEP%2C%0A%0AI%20would%20like%20a%20quote%20for%20dry%20chillies."
+              >
+                Email Enquiry
+              </a>
+            </div>
+          </div>
+
+          <div class="location-panel reveal">
+            <div>
+              <span class="eyebrow" style="margin-bottom:6px;">Warehouse &amp; Yard</span>
+              <h3 style="font-family:var(--font-display); font-size:1.85rem; color:var(--cream); margin-bottom:10px;">Business Location (Placeholder)</h3>
+              <p style="color:var(--cream-muted); font-size:0.94rem;">
+                Shop / Yard No. 00, Spice Trading Market Complex, Guntur / Regional Agricultural Hub, India &mdash; <em>(Replace with your exact warehouse &amp; office address)</em>.
+              </p>
+            </div>
+
+            <div class="map-placeholder">
+              <div class="map-pin" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <strong style="color:var(--cream); font-family:var(--font-display); font-size:1.25rem;">SANDEEP TRADERS &bull; Spice Yard Hub</strong>
+              <span style="font-size:0.84rem; color:var(--cream-muted); max-width:34ch;">
+                Business Location Placeholder &bull; Dispatch Hours: Mon &ndash; Sat, 09:00 AM &ndash; 07:00 PM
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="font-family:var(--font-display); font-size:1.35rem; color:var(--cream); letter-spacing:0.06em;">SANDEEP TRADERS</strong>
+          <p style="font-size:0.82rem; margin-top:4px;">Premium Dry Chilli Wholesale &amp; Retail Trading &bull; By SANDEEP</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#products">Products</a>
+          <a href="#market-prices">Market Prices</a>
+          <a href="#wholesale-orders">Wholesale Orders</a>
+          <a href="#order-form">Get a Quote</a>
+          <a href="#contact">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear"></span> SANDEEP TRADERS. All rights reserved.</span>
+        <span>Frontend Showcase &bull; Demo Prices &amp; Demo Order Submission Only</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* ============================================================
+         1. Product Catalog & Offline-Safe SVG Fallback Generator
+         ============================================================ */
+      const PRODUCTS = [
+        {
+          id: "sannam-s4",
+          name: "Sannam S4 Dry Chilli",
+          origin: "Guntur, Andhra Pradesh",
+          category: "high-heat",
+          grade: "Export Grade-A (With Stem / Stemless)",
+          colorLevel: "Deep Crimson (70-85 ASTA)",
+          colorSwatch: "#a91b24",
+          heatLevel: "Medium-High (35,000-45,000 SHU)",
+          heatScore: 4,
+          retailPrice: 245,
+          wholesalePrice: 225,
+          stockKg: 18500,
+          image: "https://commons.wikimedia.org/wiki/Special:FilePath/Dried_chili_peppers.jpg?width=800"
+        },
+        {
+          id: "teja",
+          name: "Teja Dry Chilli",
+          origin: "Khammam & Guntur Belt",
+          category: "high-heat",
+          grade: "S17 Super Fine Export",
+          colorLevel: "Bright Fiery Red (65-75 ASTA)",
+          colorSwatch: "#d42828",
+          heatLevel: "Extra Hot (75,000-100,000 SHU)",
+          heatScore: 5,
+          retailPrice: 285,
+          wholesalePrice: 262,
+          stockKg: 14200,
+          image: "https://commons.wikimedia.org/wiki/Special:FilePath/Dry_Chili_pepper.jpg?width=800"
+        },
+        {
+          id: "byadgi",
+          name: "Byadgi Dry Chilli",
+          origin: "Haveri, Karnataka",
+          category: "high-color",
+          grade: "Kaddi & Dabbi Wrinkled Premium",
+          colorLevel: "Ultra-Rich Ruby (130-160 ASTA)",
+          colorSwatch: "#7d1018",
+          heatLevel: "Mild (8,000-15,000 SHU)",
+          heatScore: 2,
+          retailPrice: 340,
+          wholesalePrice: 312,
+          stockKg: 9800,
+          image: "https://commons.wikimedia.org/wiki/Special:FilePath/Byadgi_Chilli.jpg?width=800"
+        },
+        {
+          id: "mundu",
+          name: "Mundu Dry Chilli",
+          origin: "Ramanathapuram, Tamil Nadu",
+          category: "mild-aromatic",
+          grade: "Round Gourmet Grade-1",
+          colorLevel: "Glossy Cherry Red (60-75 ASTA)",
+          colorSwatch: "#b61c24",
+          heatLevel: "Balanced Medium (20,000-30,000 SHU)",
+          heatScore: 3,
+          retailPrice: 270,
+          wholesalePrice: 248,
+          stockKg: 7400,
+          image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ramanathapuram_Mundu_chilli.jpg?width=800"
+        },
+        {
+          id: "guntur",
+          name: "Guntur Dry Chilli",
+          origin: "Guntur Mandi, Andhra Pradesh",
+          category: "high-heat",
+          grade: "334 / Wonderhot Commercial",
+          colorLevel: "Vibrant Scarlet (75-90 ASTA)",
+          colorSwatch: "#bf1e28",
+          heatLevel: "Hot (45,000-60,000 SHU)",
+          heatScore: 4,
+          retailPrice: 230,
+          wholesalePrice: 212,
+          stockKg: 24000,
+          image: "https://commons.wikimedia.org/wiki/Special:FilePath/Andhra_Chillies.jpg?width=800"
+        },
+        {
+          id: "kashmiri",
+          name: "Kashmiri Dry Chilli",
+          origin: "Northern Spice Belt",
+          category: "high-color",
+          grade: "Hand-Sorted Whole Gourmet",
+          colorLevel: "Deep Velvet Maroon (120-145 ASTA)",
+          colorSwatch: "#6a0d16",
+          heatLevel: "Very Mild (1,000-2,000 SHU)",
+          heatScore: 1,
+          retailPrice: 460,
+          wholesalePrice: 422,
+          stockKg: 5600,
+          image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kashmiri_Red_Chilli.JPG?width=800"
+        }
+      ];
+
+      // Build clean cultivar-specific SVG fallback so no broken images ever appear offline
+      function createFallbackSvgDataUri(title, primaryColor) {
+        const safeColor = primaryColor || "#a91b24";
+        const svg = `
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+            <defs>
+              <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+                <stop offset="0%" stop-color="#3a0b12"/>
+                <stop offset="100%" stop-color="#0f0708"/>
+              </radialGradient>
+              <linearGradient id="pod" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#e23b3b"/>
+                <stop offset="55%" stop-color="${safeColor}"/>
+                <stop offset="100%" stop-color="#3f060c"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="560" fill="url(#bg)"/>
+            <circle cx="400" cy="255" r="165" fill="rgba(212,175,55,0.08)" stroke="rgba(212,175,55,0.3)" stroke-width="1.5"/>
+            <g transform="translate(265,120) rotate(-14)">
+              <path d="M195 25 C212 10 232 10 245 20" stroke="#9d8b3e" stroke-width="8" fill="none" stroke-linecap="round"/>
+              <path d="M198 32 C226 68 205 148 135 215 C80 268 18 286 -10 272 C15 245 36 210 60 162 C95 92 135 28 198 32 Z" fill="url(#pod)"/>
+            </g>
+            <g transform="translate(335,175) rotate(12) scale(0.88)">
+              <path d="M195 25 C212 10 232 10 245 20" stroke="#9d8b3e" stroke-width="8" fill="none" stroke-linecap="round"/>
+              <path d="M198 32 C226 68 205 148 135 215 C80 268 18 286 -10 272 C15 245 36 210 60 162 C95 92 135 28 198 32 Z" fill="url(#pod)"/>
+            </g>
+            <text x="400" y="472" text-anchor="middle" fill="#eccb67" font-family="Georgia, serif" font-size="28" font-weight="bold">${title}</text>
+            <text x="400" y="505" text-anchor="middle" fill="#d6c5ad" font-family="monospace" font-size="14" letter-spacing="3">SANDEEP TRADERS &bull; EXPORT GRADE</text>
+          </svg>
+        `.trim();
+        return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+      }
+
+      function attachImageFallback(imgElement, title, color) {
+        imgElement.addEventListener("error", function handleErr() {
+          imgElement.removeEventListener("error", handleErr);
+          imgElement.src = createFallbackSvgDataUri(title, color);
+        });
+      }
+
+      document.querySelectorAll("img[data-fallback-key]").forEach((img) => {
+        const key = img.getAttribute("data-fallback-key");
+        const label = key === "hero" ? "Sun-Dried Guntur Harvest" : "SANDEEP TRADERS Graded Chillies";
+        attachImageFallback(img, label, "#b91c28");
+      });
+
+      const formatINR = (num) => "₹" + Math.round(num).toLocaleString("en-IN");
+
+      /* ============================================================
+         2. Render Product Cards & Filter Logic
+         ============================================================ */
+      const productsGrid = document.getElementById("productsGrid");
+      const filterButtons = document.querySelectorAll(".filter-btn");
+
+      function renderProducts(filter = "all") {
+        const visibleProducts = PRODUCTS.filter((item) => {
+          if (filter === "all") return true;
+          if (filter === "mild-aromatic") return item.heatScore <= 3;
+          return item.category === filter;
+        });
+
+        productsGrid.innerHTML = "";
+
+        visibleProducts.forEach((p) => {
+          const dots = Array.from({ length: 5 }, (_, idx) => {
+            const filled = idx < p.heatScore ? "filled" : "";
+            return `<span class="heat-dot ${filled}"></span>`;
+          }).join("");
+
+          const card = document.createElement("article");
+          card.className = "product-card";
+          card.innerHTML = `
+            <div class="product-media">
+              <span class="stock-badge">Stock: ${p.stockKg.toLocaleString("en-IN")} kg</span>
+              <span class="origin-badge">${p.origin}</span>
+              <img src="${p.image}" alt="${p.name}" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">${p.name}</h3>
+              <div class="spec-list">
+                <div class="spec-row">
+                  <span class="spec-label">Quality Grade</span>
+                  <span class="spec-value">${p.grade}</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-label">Colour Level</span>
+                  <span class="spec-value">
+                    <span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:${p.colorSwatch};margin-right:6px;vertical-align:middle;"></span>${p.colorLevel}
+                  </span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-label">Heat Level</span>
+                  <span class="spec-value">${p.heatLevel}<span class="heat-dots" aria-hidden="true">${dots}</span></span>
+                </div>
+              </div>
+              <div class="product-footer">
+                <div class="price-box">
+                  <small>Sample Price / KG</small>
+                  <strong>${formatINR(p.retailPrice)} <span style="font-size:0.75rem;color:var(--cream-muted);font-weight:400;">/ kg</span></strong>
+                </div>
+                <button type="button" class="btn btn-gold request-quote-btn" data-product-id="${p.id}" style="padding:10px 18px;font-size:0.84rem;">
+                  Request Quote
+                </button>
+              </div>
+            </div>
+          `;
+
+          const imgEl = card.querySelector("img");
+          attachImageFallback(imgEl, p.name, p.colorSwatch);
+          productsGrid.appendChild(card);
+        });
+
+        productsGrid.querySelectorAll(".request-quote-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const productId = btn.getAttribute("data-product-id");
+            preselectOrderForm(productId, "Wholesale", 100);
+          });
+        });
+      }
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterButtons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderProducts(btn.getAttribute("data-filter"));
+        });
+      });
+
+      /* ============================================================
+         3. Daily Market Price Dashboard (API-Ready Demo Service)
+         ============================================================ */
+      const MarketPriceService = {
+        apiEndpoint: "/api/v1/market-prices", // Hook for future backend integration
+        demoSnapshot: [
+          { id: "sannam-s4", name: "Sannam S4 Dry Chilli", grade: "Export Grade-A", min: 215, max: 255 },
+          { id: "teja", name: "Teja Dry Chilli", grade: "S17 Super Fine", min: 255, max: 298 },
+          { id: "byadgi", name: "Byadgi Dry Chilli", grade: "Kaddi / Dabbi", min: 305, max: 355 },
+          { id: "mundu", name: "Mundu Dry Chilli", grade: "Round Grade-1", min: 240, max: 282 },
+          { id: "guntur", name: "Guntur Dry Chilli", grade: "334 Commercial", min: 205, max: 242 },
+          { id: "kashmiri", name: "Kashmiri Dry Chilli", grade: "Whole Gourmet", min: 410, max: 480 }
+        ],
+
+        /**
+         * Fetches market prices. Currently returns clearly marked demo data.
+         * Replace body with `fetch(this.apiEndpoint)` when backend is connected.
+         */
+        async fetchMarketPrices(simulateVariance = false) {
+          const now = new Date();
+          const formattedTimestamp = now.toLocaleString("en-IN", {
+            day: "2-digit",
+            month: "short",
+            year: "numeric",
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit"
+          });
+
+          const rows = this.demoSnapshot.map((row) => {
+            const delta = simulateVariance ? Math.floor(Math.random() * 7) - 3 : 0;
+            const minPrice = row.min + delta;
+            const maxPrice = row.max + delta;
+            const avgPrice = Math.round((minPrice + maxPrice) / 2);
+            return {
+              ...row,
+              minPrice,
+              maxPrice,
+              avgPrice,
+              updatedAt: formattedTimestamp
+            };
+          });
+
+          return {
+            isDemo: true,
+            updatedAt: formattedTimestamp,
+            items: rows
+          };
+        }
+      };
+
+      const marketTableBody = document.getElementById("marketTableBody");
+      const marketLastUpdated = document.getElementById("marketLastUpdated");
+      const refreshDemoRatesBtn = document.getElementById("refreshDemoRatesBtn");
+
+      async function loadMarketDashboard(simulateVariance = false) {
+        const data = await MarketPriceService.fetchMarketPrices(simulateVariance);
+        marketLastUpdated.textContent = `Last Updated (Demo Snapshot): ${data.updatedAt}`;
+
+        marketTableBody.innerHTML = data.items
+          .map(
+            (item) => `
+            <tr>
+              <td><strong>${item.name}</strong></td>
+              <td>${item.grade}</td>
+              <td class="mono-price">${formatINR(item.minPrice)}</td>
+              <td class="mono-price">${formatINR(item.maxPrice)}</td>
+              <td><span class="avg-pill">${formatINR(item.avgPrice)}</span></td>
+              <td style="font-family:var(--font-mono);font-size:0.8rem;color:var(--ink-muted);">${item.updatedAt} (Demo)</td>
+            </tr>
+          `
+          )
+          .join("");
+      }
+
+      refreshDemoRatesBtn.addEventListener("click", () => loadMarketDashboard(true));
+
+      /* ============================================================
+         4. Wholesale & Retail Order Calculators + Form Sync
+         ============================================================ */
+      const wsProduct = document.getElementById("wsProduct");
+      const wsQty = document.getElementById("wsQty");
+      const wsPresets = document.getElementById("wsPresets");
+      const wsUnitRate = document.getElementById("wsUnitRate");
+      const wsSubtotal = document.getElementById("wsSubtotal");
+      const wsDiscount = document.getElementById("wsDiscount");
+      const wsDiscountRow = document.getElementById("wsDiscountRow");
+      const wsTotal = document.getElementById("wsTotal");
+      const wsProceedBtn = document.getElementById("wsProceedBtn");
+
+      const rtProduct = document.getElementById("rtProduct");
+      const rtQty = document.getElementById("rtQty");
+      const rtPresets = document.getElementById("rtPresets");
+      const rtUnitRate = document.getElementById("rtUnitRate");
+      const rtQtyLabel = document.getElementById("rtQtyLabel");
+      const rtTotal = document.getElementById("rtTotal");
+      const rtProceedBtn = document.getElementById("rtProceedBtn");
+
+      const orderProduct = document.getElementById("orderProduct");
+      const custType = document.getElementById("custType");
+      const orderQty = document.getElementById("orderQty");
+      const tradeOrderForm = document.getElementById("tradeOrderForm");
+      const orderConfirmation = document.getElementById("orderConfirmation");
+      const confirmationDetails = document.getElementById("confirmationDetails");
+
+      const formSumProduct = document.getElementById("formSumProduct");
+      const formSumType = document.getElementById("formSumType");
+      const formSumUnit = document.getElementById("formSumUnit");
+      const formSumQty = document.getElementById("formSumQty");
+      const formSumSubtotal = document.getElementById("formSumSubtotal");
+      const formSumDiscountRow = document.getElementById("formSumDiscountRow");
+      const formSumDiscount = document.getElementById("formSumDiscount");
+      const formSumTotal = document.getElementById("formSumTotal");
+      const discountHint = document.getElementById("discountHint");
+
+      const BULK_DISCOUNT_THRESHOLD_KG = 100;
+      const BULK_DISCOUNT_RATE = 0.10;
+
+      function populateProductSelects() {
+        const wsOptions = PRODUCTS.map(
+          (p) => `<option value="${p.id}">${p.name} (${formatINR(p.wholesalePrice)}/kg Wholesale)</option>`
+        ).join("");
+        const rtOptions = PRODUCTS.map(
+          (p) => `<option value="${p.id}">${p.name} (${formatINR(p.retailPrice)}/kg Retail)</option>`
+        ).join("");
+        const formOptions = PRODUCTS.map(
+          (p) => `<option value="${p.id}">${p.name}</option>`
+        ).join("");
+
+        wsProduct.innerHTML = wsOptions;
+        rtProduct.innerHTML = rtOptions;
+        orderProduct.innerHTML = formOptions;
+      }
+
+      function getProductById(id) {
+        return PRODUCTS.find((p) => p.id === id) || PRODUCTS[0];
+      }
+
+      function calculatePricing(productId, buyerType, rawQty) {
+        const product = getProductById(productId);
+        const qty = Math.max(1, Number(rawQty) || 1);
+        const isWholesale = buyerType === "Wholesale";
+        const unitPrice = isWholesale ? product.wholesalePrice : product.retailPrice;
+        const subtotal = unitPrice * qty;
+        const discountEligible = isWholesale && qty >= BULK_DISCOUNT_THRESHOLD_KG;
+        const discountAmount = discountEligible ? subtotal * BULK_DISCOUNT_RATE : 0;
+        const total = subtotal - discountAmount;
+
+        return {
+          product,
+          buyerType,
+          qty,
+          unitPrice,
+          subtotal,
+          discountEligible,
+          discountAmount,
+          total
+        };
+      }
+
+      function updateWholesaleDesk() {
+        const res = calculatePricing(wsProduct.value, "Wholesale", wsQty.value);
+        wsUnitRate.textContent = `${formatINR(res.unitPrice)} / kg`;
+        wsSubtotal.textContent = formatINR(res.subtotal);
+        wsDiscountRow.style.opacity = res.discountEligible ? "1" : "0.55";
+        wsDiscount.textContent = res.discountEligible
+          ? `- ${formatINR(res.discountAmount)}`
+          : "Requires >= 100 kg";
+        wsTotal.textContent = formatINR(res.total);
+      }
+
+      function updateRetailDesk() {
+        const res = calculatePricing(rtProduct.value, "Retail", rtQty.value);
+        rtUnitRate.textContent = `${formatINR(res.unitPrice)} / kg`;
+        rtQtyLabel.textContent = `${res.qty} kg`;
+        rtTotal.textContent = formatINR(res.total);
+      }
+
+      function updateFormSummary() {
+        const res = calculatePricing(orderProduct.value, custType.value, orderQty.value);
+        formSumProduct.textContent = res.product.name;
+        formSumType.textContent = res.buyerType;
+        formSumUnit.textContent = `${formatINR(res.unitPrice)} / kg`;
+        formSumQty.textContent = `${res.qty.toLocaleString("en-IN")} kg`;
+        formSumSubtotal.textContent = formatINR(res.subtotal);
+
+        if (res.discountEligible) {
+          formSumDiscountRow.style.display = "flex";
+          formSumDiscount.textContent = `- ${formatINR(res.discountAmount)}`;
+          discountHint.textContent = "10% Automatic Wholesale Bulk Discount Applied!";
+        } else {
+          formSumDiscountRow.style.display = "none";
+          if (res.buyerType === "Wholesale") {
+            const needed = BULK_DISCOUNT_THRESHOLD_KG - res.qty;
+            discountHint.textContent = `Add ${needed} kg more to unlock the automatic 10% Wholesale bulk discount (100 kg minimum).`;
+          } else {
+            discountHint.textContent = "Switch to Wholesale Buyer with 100+ kg to unlock special wholesale rates & 10% bulk discount.";
+          }
+        }
+
+        formSumTotal.textContent = formatINR(res.total);
+      }
+
+      function preselectOrderForm(productId, buyerType, quantity) {
+        orderProduct.value = productId;
+        custType.value = buyerType;
+        orderQty.value = quantity;
+        updateFormSummary();
+        document.getElementById("order-form").scrollIntoView({ behavior: "smooth" });
+        setTimeout(() => document.getElementById("custName").focus(), 500);
+      }
+
+      wsPresets.querySelectorAll(".qty-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          wsPresets.querySelectorAll(".qty-chip").forEach((c) => c.classList.remove("active"));
+          chip.classList.add("active");
+          wsQty.value = chip.getAttribute("data-qty");
+          updateWholesaleDesk();
+        });
+      });
+
+      rtPresets.querySelectorAll(".qty-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          rtPresets.querySelectorAll(".qty-chip").forEach((c) => c.classList.remove("active"));
+          chip.classList.add("active");
+          rtQty.value = chip.getAttribute("data-qty");
+          updateRetailDesk();
+        });
+      });
+
+      wsProduct.addEventListener("change", updateWholesaleDesk);
+      wsQty.addEventListener("input", () => {
+        wsPresets.querySelectorAll(".qty-chip").forEach((c) => {
+          c.classList.toggle("active", c.getAttribute("data-qty") === wsQty.value);
+        });
+        updateWholesaleDesk();
+      });
+
+      rtProduct.addEventListener("change", updateRetailDesk);
+      rtQty.addEventListener("input", () => {
+        rtPresets.querySelectorAll(".qty-chip").forEach((c) => {
+          c.classList.toggle("active", c.getAttribute("data-qty") === rtQty.value);
+        });
+        updateRetailDesk();
+      });
+
+      wsProceedBtn.addEventListener("click", () => {
+        preselectOrderForm(wsProduct.value, "Wholesale", Math.max(25, Number(wsQty.value) || 100));
+      });
+
+      rtProceedBtn.addEventListener("click", () => {
+        preselectOrderForm(rtProduct.value, "Retail", Math.max(1, Number(rtQty.value) || 1));
+      });
+
+      [orderProduct, custType, orderQty].forEach((el) => {
+        el.addEventListener("change", updateFormSummary);
+        el.addEventListener("input", updateFormSummary);
+      });
+
+      /* ============================================================
+         5. Order Form Validation & Confirmation Display
+         ============================================================ */
+      tradeOrderForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById("custName").value.trim();
+        const phone = document.getElementById("custPhone").value.trim();
+        const email = document.getElementById("custEmail").value.trim();
+        const address = document.getElementById("deliveryAddress").value.trim();
+
+        if (!name || !phone || !email || !address || Number(orderQty.value) < 1) {
+          tradeOrderForm.reportValidity();
+          return;
+        }
+
+        const summary = calculatePricing(orderProduct.value, custType.value, orderQty.value);
+        const refId = "ST-" + Math.floor(100000 + Math.random() * 900000);
+
+        confirmationDetails.innerHTML = `
+          <div><strong>Demo Reference:</strong> ${refId}</div>
+          <div><strong>Customer:</strong> ${escapeHtml(name)}</div>
+          <div><strong>Mobile:</strong> ${escapeHtml(phone)}</div>
+          <div><strong>Email:</strong> ${escapeHtml(email)}</div>
+          <div><strong>Product:</strong> ${summary.product.name}</div>
+          <div><strong>Customer Type:</strong> ${summary.buyerType}</div>
+          <div><strong>Quantity:</strong> ${summary.qty.toLocaleString("en-IN")} kg</div>
+          <div><strong>Bulk Discount:</strong> ${summary.discountEligible ? "10% Applied (- " + formatINR(summary.discountAmount) + ")" : "Not Applicable"}</div>
+          <div><strong>Estimated Total:</strong> ${formatINR(summary.total)}</div>
+          <div><strong>Delivery Address:</strong> ${escapeHtml(address)}</div>
+        `;
+
+        orderConfirmation.classList.add("visible");
+        orderConfirmation.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+
+      function escapeHtml(str) {
+        return str.replace(/[&<>"']/g, (m) => ({
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#39;"
+        }[m]));
+      }
+
+      /* ============================================================
+         6. Navigation Active State, Mobile Drawer & Reveal Effects
+         ============================================================ */
+      const navbar = document.getElementById("navbar");
+      const mobileToggle = document.getElementById("mobileToggle");
+      const navLinks = document.getElementById("navLinks");
+      const navAnchors = navLinks.querySelectorAll("a");
+
+      mobileToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("open");
+        mobileToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      navAnchors.forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("open");
+          mobileToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      window.addEventListener("scroll", () => {
+        navbar.classList.toggle("scrolled", window.scrollY > 24);
+      }, { passive: true });
+
+      const sectionIds = ["home", "about", "products", "market-prices", "wholesale-orders", "contact"];
+      const navObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute("id");
+              navAnchors.forEach((a) => {
+                a.classList.toggle("active", a.getAttribute("href") === "#" + id);
+              });
+            }
+          });
+        },
+        { rootMargin: "-40% 0px -50% 0px" }
+      );
+
+      sectionIds.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) navObserver.observe(el);
+      });
+
+      const revealObserver = new IntersectionObserver(
+        (entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("in-view");
+              obs.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+
+      document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
+
+      /* ============================================================
+         7. Initialize Application
+         ============================================================ */
+      document.getElementById("currentYear").textContent = new Date().getFullYear();
+      populateProductSelects();
+      renderProducts("all");
+      loadMarketDashboard(false);
+      updateWholesaleDesk();
+      updateRetailDesk();
+      updateFormSummary();
+    })();
+  </script>
+</body>
+</html>
